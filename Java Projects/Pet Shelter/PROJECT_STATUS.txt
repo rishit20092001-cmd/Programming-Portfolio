@@ -1,0 +1,14 @@
+Pet Shelter Project
+
+it is currently a work in progress.
+
+Currently working on the basic pet system, including feeding, playing, and tracking each pet's hunger and happiness.
+
+Planning to add:
+- Interactive menu
+- Pet adoption and removal
+- Renaming pets
+- Health and energy
+- Saving pet progress
+
+More updates coming as I continue working on the project.
